@@ -274,7 +274,7 @@ function logTransaction(sheet, parsed, message) {
     parsed.cardLast4,       // D: Card Last 4
     message.getSubject(),   // E: Email Subject
     message.getId(),        // F: Message ID (dedup key)
-    "'" + parsed.monthStr,  // G: Month (YYYY-MM) as string to prevent auto-date format conversion
+    parsed.monthStr,        // G: Month (YYYY-MM)
     new Date(),             // H: Processed At
   ]);
 }
